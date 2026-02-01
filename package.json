@@ -1,0 +1,17 @@
+{
+  "name": "fake-api",
+  "version": "1.0.0",
+  "description": "Fake data for development & testing",
+  "main": "index.js",
+  "scripts": {
+    "dev": "wrangler pages dev",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "module",
+  "author": "akshitsethi",
+  "license": "ISC",
+  "devDependencies": {
+    "@faker-js/faker": "^10.2.0",
+    "wrangler": "^4.61.1"
+  }
+}

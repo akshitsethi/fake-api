@@ -1,0 +1,9 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "fakely",
+	"pages_build_output_dir": "src",
+	"compatibility_date": "2025-12-02",
+	"placement": {
+		"mode": "smart"
+	}
+}

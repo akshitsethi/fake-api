@@ -1,0 +1,5 @@
+# Node modules
+/node_modules/
+
+# MacOS Attributes
+.DS_Store
